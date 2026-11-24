@@ -1,0 +1,9 @@
+Changes:
+  - Path: "/TypeDefinitions"
+    Add:
+      Kind: StructDefinition
+      ID: 7
+      Size: 16
+  - Path: "/TypeDefinitions/1-StructDefinition/Size"
+    Remove: 8
+    Add: 32
