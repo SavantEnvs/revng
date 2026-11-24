@@ -1,0 +1,8 @@
+Architecture: x86_64
+TypeDefinitions:
+  - Kind: StructDefinition
+    ID: 0
+    Size: 8
+  - Kind: StructDefinition
+    ID: 1
+    Size: 8
